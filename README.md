@@ -8,4 +8,4 @@
 
 ## 获取 PDF
 
-在[GitHub Actions Workflows Runs](https://github.com/MioYiSama/FromCToPython/actions/workflows/build.yml)中下载 Artifacts
+Releases
