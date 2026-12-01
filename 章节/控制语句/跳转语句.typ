@@ -3,7 +3,7 @@
 #table(
   align: table_align(rows: (0,), columns: (0,)),
   columns: 3,
-  table.header([跳转], [*C*], [*Python*]),
+  table.header([跳转], [C], [Python]),
   [跳出循环],
   [
     ```c

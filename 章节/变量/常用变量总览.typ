@@ -4,7 +4,11 @@
 
 - Python的整数理论上没有大小范围，浮点数的绝对值的大小范围约为$[2.225 times 10^(-308), 1.8 times 10^(308)]$
 
+- Python没有单独的*字符*类型，单个字符就是长度为1的字符串
+
 - 虽然Python没有*数组*，但是Python有功能比数组更强大的*列表*#footnote[将在后文详细介绍]
+
+- 可以使用`type(x)`查看变量`x`的类型
 
 #table(
   align: table_align(rows: (0,), columns: (0, 3)),
@@ -60,7 +64,7 @@
   [#None],
   [#None],
 
-  [*布尔*#footnote[并非C语言原生类型，需要`#include <stdbool.h>`]（Boolean）],
+  [*布尔*#footnote[C23之前需要`#include <stdbool.h>`才能使用`bool`、`true`和`false`]（Boolean）],
   [
     ```c
     bool x = true;
@@ -77,7 +81,7 @@
   [
     ```c
     char x[] = "Hello\nWorld";
-    char* x = "Hello\nWorld";
+    const char* x = "Hello\nWorld";
     ```
   ],
   [

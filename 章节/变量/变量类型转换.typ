@@ -16,7 +16,7 @@
     int(x)
     ```
   ],
-  [#None],
+  [都是直接舍去小数部分（向零取整）],
 
   [整数],
   [浮点数],
@@ -38,7 +38,7 @@
     ```c
     char s[256];
     sprintf(s, "%d", x); // 十进制
-    // 无法直接进行二进制转换
+    sprintf(s, "%b", x); // 二进制（C23）
     sprintf(s, "%o", x); // 八进制
     sprintf(s, "%X", x); // 十六进制
     ```
@@ -51,7 +51,11 @@
     hex(x) # 十六进制
     ```
   ],
-  [C语言需要`#include <stdio.h>`],
+  [
+    C语言需要`#include <stdio.h>`
+
+    Python的结果带有前缀，如`bin(5)`的结果为`'0b101'`
+  ],
 
   [字符串],
   [整数],
@@ -71,19 +75,39 @@
     int(x, 16) # 十六进制
     ```
   ],
-  [C语言需要 `#include <stdlib.h>`],
+  [
+    C语言需要`#include <stdlib.h>`
+
+    字符串格式不正确时，Python会抛出`ValueError`异常
+  ],
+
+  [字符串],
+  [浮点数],
+  [
+    ```c
+    strtod(x, NULL);
+    ```
+  ],
+  [
+    ```py
+    float(x)
+    ```
+  ],
+  [C语言需要`#include <stdlib.h>`],
 
   [任意类型],
   [布尔],
   [
-    #None
+    ```c
+    (bool)x
+    ```
   ],
   [
     ```py
     bool(x)
     ```
   ],
-  [#None],
+  [`0`、`0.0`、空字符串、空容器和`None`转换为`False`，其余一般为`True`],
 
   [可迭代对象 #footnote[详情#SeeAlso(l: <Iterate>, name: "章节")]<iterable>],
   [列表],

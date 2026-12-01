@@ -1,8 +1,11 @@
 #import "lib.typ": *
 
+#set document(title: "From C To Python", author: "澪依")
+
 /* 字体 */
 #set text(
-  lang: "cn",
+  lang: "zh",
+  region: "cn",
   font: "Noto Serif CJK SC",
 )
 #show raw: set text(
@@ -59,8 +62,6 @@
 == 变量类型转换
 
 #include "章节/变量/变量类型转换.typ"
-
-#pagebreak()
 
 == 特殊赋值方式
 
@@ -136,23 +137,25 @@
 
 #include "章节/结构体和类/基础概念.typ"
 
-== 方法
-
-#include "章节/结构体和类/方法.typ"
-
-== 区别
-
-#include "章节/结构体和类/区别.typ"
-
-#pagebreak()
-
 == 基础语法
 
 #include "章节/结构体和类/基础语法.typ"
 
+#pagebreak()
+
+== 方法
+
+#include "章节/结构体和类/方法.typ"
+
+#pagebreak()
+
 == 继承
 
 #include "章节/结构体和类/继承.typ"
+
+== 区别
+
+#include "章节/结构体和类/区别.typ"
 
 #pagebreak()
 
@@ -216,7 +219,7 @@
 
 = 内存
 
-== 引用
+== 引用<Reference>
 
 #include "章节/内存/引用.typ"
 
@@ -256,8 +259,6 @@
 
 #include "章节/库/文件.typ"
 
-#pagebreak()
-
 == 常用标准库
 
 #include "章节/库/常用标准库.typ"
@@ -284,7 +285,7 @@
 
 #include "章节/异常与with/捕获异常.typ"
 
-== with关键字
+== with关键字<With>
 
 #include "章节/异常与with/with.typ"
 

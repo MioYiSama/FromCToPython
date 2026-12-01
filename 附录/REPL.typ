@@ -17,3 +17,7 @@ REPL的好处有很多：
 4. 可以把它当作计算器使用：
 
 #image("../图片/repl-calc.png")
+
+在REPL中输入`help(对象)`可以查看函数、类等的帮助文档，比如`help(print)`。
+
+要退出REPL，可以输入`exit()`，或按下`Ctrl+Z`后回车（Windows）、`Ctrl+D`（macOS/Linux）。

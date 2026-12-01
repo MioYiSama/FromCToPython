@@ -1,5 +1,9 @@
 #import "../../lib.typ": table_align
 
+注：
+
+- Python的整数没有位数限制，也没有无符号整数，因此`~x`的结果永远是`-x - 1`
+
 #table(
   align: center,
   columns: 3,

@@ -1,4 +1,4 @@
-注：#quote[异常]仅存在于Python中，不存在于C语言中。
+注：C语言没有异常机制，通常通过函数的返回值（如`-1`、`NULL`）或`errno`来表示错误，而Python主要通过异常来处理错误。
 
 *异常*（Exception）指代码执行过程中出现的错误。
 这种错误往往会导致程序直接终止运行。
@@ -36,3 +36,19 @@
 3. #quote[division by zero]指*错误消息*。错误消息可以帮助开发者更快了解异常的错误原因。
 
 异常会直接终止程序，打断后续的代码的执行，因此后面的`print(a)`不会被执行。
+
+常见的异常类型有：
+
+#table(
+  align: center + horizon,
+  columns: 2,
+  table.header([异常类型], [含义]),
+  [`ZeroDivisionError`], [除数为0],
+  [`TypeError`], [类型错误，如`'1' + 1`],
+  [`ValueError`], [值错误，如`int('abc')`],
+  [`IndexError`], [索引越界，如`[1, 2][5]`],
+  [`KeyError`], [字典中不存在该键],
+  [`NameError`], [使用了未赋值的变量],
+  [`AttributeError`], [对象没有该属性或方法],
+  [`FileNotFoundError`], [文件不存在],
+)
